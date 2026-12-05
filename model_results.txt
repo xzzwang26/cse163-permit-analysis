@@ -1,0 +1,48 @@
+modeling frame shape: (33737, 32)
+target median: 96.0
+application-time | RandomForest
+  held-out MAE  = 110.69 days
+  held-out RMSE = 200.96 days
+  held-out R^2  = 0.229
+  CV MAE        = 113.37 (+/- 1.28)
+  best params   = {'model__max_depth': 10, 'model__min_samples_split': 2, 'model__n_estimators': 150}
+application-time | GradientBoosting
+  held-out MAE  = 110.59 days
+  held-out RMSE = 201.44 days
+  held-out R^2  = 0.225
+  CV MAE        = 113.90 (+/- 1.33)
+  best params   = {'model__learning_rate': 0.05, 'model__max_depth': 5, 'model__n_estimators': 150}
+application-time SHAP top features (GradientBoosting):
+HousingUnitsAdded              55.510
+log_cost                       35.864
+white_share                     7.430
+black_share                     6.644
+two_or_more_share               6.478
+PermitTypeMapped_Demolition     6.316
+asian_share                     6.031
+population                      5.038
+med_income                      3.648
+aian_share                      3.395
+mid-process | RandomForest
+  held-out MAE  = 49.83 days
+  held-out RMSE = 121.95 days
+  held-out R^2  = 0.716
+  CV MAE        = 50.42 (+/- 1.27)
+  best params   = {'model__max_depth': 15, 'model__min_samples_split': 2, 'model__n_estimators': 150}
+mid-process | GradientBoosting
+  held-out MAE  = 51.11 days
+  held-out RMSE = 122.48 days
+  held-out R^2  = 0.714
+  CV MAE        = 51.19 (+/- 1.43)
+  best params   = {'model__learning_rate': 0.1, 'model__max_depth': 5, 'model__n_estimators': 150}
+mid-process SHAP top features (RandomForest):
+DaysOutCorrections    73.868
+NumberReviewCycles    55.112
+HousingUnitsAdded     15.569
+log_cost              10.766
+black_share            3.793
+two_or_more_share      2.850
+med_income             2.561
+population             2.446
+white_share            2.309
+aian_share             2.286
